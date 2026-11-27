@@ -1,0 +1,90 @@
+{
+  "source": "github",
+  "source_url": "https://github.com/delvisoficial78-collab/monjaro-chia-garden.git",
+  "capabilities": [
+    {
+      "capability": "application code and routes",
+      "source": "TanStack Start single-page quiz funnel in src/routes/index.tsx and src/lib/funnel-engine.ts",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Recreate the source funnel in the project and apply the requested first-step copy and order."
+    },
+    {
+      "capability": "schema and database",
+      "source": "No schema or database integration detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "application records",
+      "source": "No database-backed records or record export detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "authentication identities",
+      "source": "No authentication flow or user store detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "authorization",
+      "source": "No roles, memberships, or protected data detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "uploaded file bytes and static media",
+      "source": "Bundled images and styles under public/funnel, public/images, and public/css",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Copy the source media and verify that the funnel images and styles load."
+    },
+    {
+      "capability": "external providers",
+      "source": "Meta Pixel 1810716507012315 and Kursinha checkout links",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Keep the existing tracking and checkout destinations, then verify the checkout handoff."
+    },
+    {
+      "capability": "public endpoints and callbacks",
+      "source": "No application endpoints or callbacks detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "webhooks and schedules",
+      "source": "No webhooks, cron jobs, or scheduled tasks detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "secrets",
+      "source": "No required environment variables or private credentials detected",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "cutover",
+      "source": "Static quiz funnel with third-party checkout links",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Keep existing checkout URLs; verify the destination before treating cutover as complete."
+    },
+    {
+      "capability": "verification",
+      "source": "User-facing quiz flow and third-party handoff",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Verify the first gender step, quiz progression, responsive display, and checkout handoff where safe."
+    }
+  ]
+}

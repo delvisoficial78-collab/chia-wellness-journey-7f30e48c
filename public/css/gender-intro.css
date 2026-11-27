@@ -1,0 +1,27 @@
+.gender-intro {
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto 1.125rem;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.gender-intro__claim {
+  margin: 0 0 0.5rem;
+  color: var(--accent, currentColor);
+  font-size: 1.125rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.gender-intro__lead {
+  margin: 0 auto;
+  color: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.gender-intro__lead strong {
+  color: var(--accent, currentColor);
+  font-weight: 800;
+}

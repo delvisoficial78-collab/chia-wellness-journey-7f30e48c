@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Quiz funnel
+- Keep `/` as the existing DOM-driven funnel, mounted once from `src/routes/index.tsx`, with step definitions in `src/lib/funnel-engine.ts` and source styles/media in `public/`; why: the migrated flow relies on its DOM selectors and stable asset URLs.
