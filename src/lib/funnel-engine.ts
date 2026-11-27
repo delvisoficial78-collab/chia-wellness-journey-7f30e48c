@@ -170,7 +170,8 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
     {
       id: `provas-sociais`,
       type: `proof`,
-      title: `Até mulheres que acreditavam ter um corpo difícil de emagrecer a conquistar esses resultados.`,
+      title: `Com o Monjaro de Chia você não precisa fazer dietas, praticar exercícios e muito menos fazer jejum.`,
+      subtitle: `Até mulheres que acreditavam ter um corpo difícil de emagrecer a conquistar esses resultados.`,
       cta: `CONTINUAR`,
     },
     {
@@ -1080,7 +1081,8 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
   function proofStep(e: any) {
     g.innerHTML = `
     ${U(e)}
-    <h1 class="title--lg recipe-testimonials__headline">${B(e)}</h1>
+    <h1 class="title recipe-intro__title">${B(e)}</h1>
+    <p class="subtitle">${e.subtitle}</p>
     ${renderTestimonials()}
     <button class="cta recipe-cta-inline" type="button" data-next>${e.cta}</button>`;
   }
