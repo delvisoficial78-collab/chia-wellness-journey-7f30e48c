@@ -280,22 +280,6 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
       cta: `PERSONALIZAR MINHA RECEITA`,
     },
     {
-      id: `historia-claudia`,
-      type: `story`,
-      title: `A história da Cláudia`,
-      image: `historia-claudia.png`,
-      paragraphs: [
-        `Essa é a Cláudia. Há um ano atrás, ela chegou no meu consultório pesando cento e dez quilos, com 43 anos. O pior: ela tinha tentado absolutamente tudo para emagrecer, mas, depois que ganhou seu segundo filho, aos trinta e sete anos, nada funcionava mais. Ela foi no limite: dietas cada vez mais restritivas, ficava horas sem comer e, quando comia, era salada; horas de academia todo dia; um detox de sete dias só de suco verde. Quase desmaiou.`,
-        `Sempre o mesmo padrão: perdia cinco, seis quilos e ganhava tudo de volta depois, às vezes até mais. Até que um dia ela teve um colapso. Estava num jantar de família quando uma tia, sem maldade nenhuma, falou: “Cláudia, você está grávida de novo?” Ela não estava. Era a barriga mesmo. Ela saiu daquele jantar, foi pro banheiro e chorou muito.`,
-        `E foi enquanto ela me contava isso que eu me perguntei: se eu, que sou especialista, não estou conseguindo ajudá-la a emagrecer, tem algo muito errado com o que a gente sabe sobre o emagrecimento feminino. Foi aí que eu comecei a pesquisar por que mulheres engordam depois dos trinta de um jeito que homens não engordam. Por que dieta, academia, caminhada, aulas coletivas, tudo para de funcionar nessa fase? E foi quando eu encontrei algo que mudou tudo.`,
-        `Eu fui pesquisar e me deparei com algo que sempre me intrigou: por que mulheres japonesas raramente engordam, independente da idade? Mulheres japonesas com cinquenta, sessenta, setenta anos, magras, ativas, com energia. Enquanto isso, no Ocidente, mulheres engordam do nada depois dos trinta. Qual é a diferença?`,
-        `Pesquisadores analisaram o perfil hormonal e o microbioma de mulheres japonesas e descobriram que elas apresentavam níveis muito menores de cortisol, baixa inflamação intestinal e receptores de leptina funcionando normalmente. Tudo porque no Japão, todos os dias, elas consomem chia hidratada.`,
-        `Sim, mulheres japonesas consomem chia hidratada diariamente e isso cria um gel poderoso que, ao chegar ao intestino, age diretamente sobre o estado inflamatório crônico, desbloqueia os receptores de leptina e entrega ao corpo exatamente o sinal de que não há perigo, fazendo com que ele pare de acumular gordura visceral. Quando o corpo recebe esse sinal, o modo de preservação hormonal desliga, a fome infinita desaparece e o organismo finalmente autoriza a queima da gordura estocada.`,
-        `Quando eu vi isso, imediatamente passei a receita da chia para a Cláudia. Ela começou a tomar todas as manhãs. Em três dias, a fome tinha desaparecido. Em duas semanas, ela já tinha eliminado sete quilos e o peso não voltou, porque ela estava desligando o modo de preservação hormonal, consumindo a chia todos os dias. Foi aí que eu comecei a ensinar isso pras minhas outras pacientes que tinham dificuldade pra emagrecer. E os resultados foram absurdos. Mulheres que não emagreciam há anos perderam vinte, trinta, quarenta quilos de gordura.`,
-      ],
-      cta: `CONTINUAR`,
-    },
-    {
       id: `peso-atual`,
       type: `measure`,
       title: `Qual é o seu peso atual?`,
@@ -1088,21 +1072,19 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
   }
 
   function oe(e: any) {
-    const testimonials = renderTestimonials();
 
     g.innerHTML = `
     ${U(e)}
-    <h1 class="title recipe-intro__title">Análise das respostas</h1>
+    <h1 class="title recipe-intro__title">Em segundos, você vai receber sua combinação personalizada do Monjaro de Chia.</h1>
     <div class="recipe-intro__card recipe-intro__card--center recipe-intro__card--gap">
-      <p>Pelo que foi analisado nas suas respostas, o seu corpo está preso no modo de preservação hormonal. E é isso que está impedindo você de emagrecer.</p>
+      <p>Talvez o que mais te incomode não seja apenas o número que aparece na balança, mas olhar para o espelho e sentir que já não tens o corpo em que te sentias bonita e confiante. Talvez já tenhas tentado várias dietas, reduzido a quantidade de comida e feito esforços para emagrecer, mas, mesmo assim, continuas sem alcançar o resultado que tanto desejas.</p>
+      <p>Pelo que eu analisei nas suas respostas, o seu corpo está preso no que eu chamo de modo de preservação hormonal. E é exatamente isso que está impedindo você de emagrecer.</p>
       <p>Mas não se preocupe: a receita da chia que eu vou te mostrar quebra esse bloqueio, cria um gel poderoso no seu estômago e faz o seu corpo voltar a queimar gordura naturalmente, podendo eliminar até 10 quilos no primeiro mês e 25 quilos em noventa dias.</p>
     </div>
     <div class="recipe-intro__card recipe-intro__card--center recipe-intro__card--gap">
       <h2 class="title--lg">O que é o monjaro de chia</h2>
       <p>O Monjaro de Chia, é um protocolo personalizado que, com base no seu perfil, entrega a combinação exata, o ingrediente certo, a proporção certa e o momento certo do dia pra você começar a desligar o modo de preservação hormonal ainda hoje, sem passar fome, sem mudar tudo o que você come, apenas fazendo um ajuste diário com o que já existe na sua cozinha.</p>
     </div>
-    <h2 class="title--lg recipe-testimonials__headline">Até mulheres que acreditavam ter um corpo difícil de emagrecer a conquistar esses resultados.</h2>
-    ${testimonials}
     <div class="recipe-intro__card recipe-intro__card--center recipe-intro__card--gap">
       <p>Eu preciso que você responda mais algumas perguntas rápidas. Com as suas respostas, eu identifico qual é a sua combinação específica. E na próxima página eu te revelo o seu protocolo personalizado do Monjaro de Chia.</p>
     </div>
