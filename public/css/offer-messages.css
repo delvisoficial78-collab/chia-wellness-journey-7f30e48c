@@ -8,9 +8,9 @@
   font-size: 15px; line-height: 1.45; box-shadow: 0 6px 16px rgba(0,0,0,.15);
 }
 .offer-message p + p { margin-top: 10px; }
-.offer-message::before {
+.offer-message__avatar {
   position: absolute; left: -34px; bottom: 0; width: 26px; height: 26px;
-  border-radius: 50%; background: #3a3a3d url("/funnel/logo-tema.webp") center/cover; content: "";
+  border-radius: 50%; object-fit: cover; display: block;
 }
 .offer-card {
   margin-top: 24px; padding: 22px 18px; border-radius: 22px; text-align: center;

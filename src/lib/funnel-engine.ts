@@ -7,6 +7,9 @@
  */
 
 import claudiaStoryImage from "@/assets/historia-claudia.png.asset.json";
+import profileOne from "@/assets/perfil-relato-1.webp.asset.json";
+import profileTwo from "@/assets/perfil-relato-2.webp.asset.json";
+import profileThree from "@/assets/perfil-relato-3.webp.asset.json";
 
 export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
   const g = shell;
@@ -1277,10 +1280,12 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
     const t = x.variant === `B` ? `checkout_b` : `checkout`;
     const n = (x.variant === `B` ? u.ofertasB : u.ofertasA)[0].checkout;
     const r = e.oferta;
+    const profiles = [profileOne, profileTwo, profileThree];
     const proofMessages = (e.mensagens || [])
       .map(
         (paragraphs: string[], index: number) => `
           <article class="offer-message" aria-label="Relato ${index + 1}">
+            <img class="offer-message__avatar" src="${profiles[index]?.url ?? profileOne.url}" alt="Foto de perfil" width="26" height="26" loading="lazy">
             ${paragraphs
               .map((paragraph) => `<p>${L(paragraph).replace(/[&<>"']/g, (char: string) => ({ "&": `&amp;`, "<": `&lt;`, ">": `&gt;`, '"': `&quot;`, "'": `&#39;` })[char] || char)}</p>`)
               .join(``)}
