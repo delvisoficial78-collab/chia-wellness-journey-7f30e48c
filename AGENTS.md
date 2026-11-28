@@ -31,3 +31,4 @@ use the editor.
 
 ## Quiz funnel
 - Keep `/` as the existing DOM-driven funnel, mounted once from `src/routes/index.tsx`, with step definitions in `src/lib/funnel-engine.ts` and source styles/media in `public/`; why: the migrated flow relies on its DOM selectors and stable asset URLs.
+- Do not load Meta Business Tools on the health questionnaire or its checkout flow; why: even generic page/checkout events reveal sensitive health context, which consent or event renaming cannot make eligible.
