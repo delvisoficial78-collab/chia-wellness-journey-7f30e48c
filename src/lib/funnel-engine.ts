@@ -1296,13 +1296,25 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
     <div class="recipe-intro__card recipe-intro__card--center offer-result">
       <p>${L(e.resultadoExtra)}</p>
     </div>
-    <section class="offer-proof" aria-label="Relatos de clientes">
-      <div class="offer-proof__messages">${proofMessages}</div>
-    </section>
-    <div class="oferta">
-      <img class="offer-img" src="${f(r.image)}" alt="${r.alt}" width="600" height="901" loading="lazy">
+    <div class="oferta offer-card">
+      <div class="offer-card__badge">🔒 OFERTA EXCLUSIVA</div>
+      <div class="offer-card__brand">MOUNJARO <span>de Chia 🌿</span></div>
+      <div class="offer-card__plan">PLANO COMPLETO</div>
+      <p class="offer-card__lead">Acesso completo por apenas</p>
+      <div class="offer-card__price">5.000 <small>kz</small></div>
+      <div class="offer-card__pill">✔ Pagamento único • Acesso imediato</div>
+      <ul class="offer-card__list">
+        <li><span class="offer-card__icon">📖</span><div><strong>Receita Completa do Mounjaro de Chia</strong><p>O passo a passo completo para preparar o seu Mounjaro de Chia em casa.</p></div></li>
+        <li><span class="offer-card__icon">📅</span><div><strong>Protocolo de 30 Dias</strong><p>Plano diário completo para potencializar seus resultados durante 30 dias.</p></div></li>
+        <li><span class="offer-card__icon">🥗</span><div><strong>Guia de Alimentos Permitidos</strong><p>Lista completa do que você pode e deve comer para acelerar seus resultados.</p></div></li>
+      </ul>
+      <div class="offer-card__guarantee"><span class="offer-card__shield">30</span><div><strong>GARANTIA INCONDICIONAL DE 30 DIAS</strong><p>Não gostou? Devolvemos todo o seu dinheiro. Sem perguntas, sem burocracia.</p></div></div>
       <a class="cta ${t}" data-checkout="${r.evento}" href="${w(n)}" rel="noopener">${r.cta}</a>
-    </div>`;
+    </div>
+    <section class="offer-proof" aria-label="Relatos de clientes">
+      <p class="offer-proof__intro"><strong>Veja o que dizem quem já começou:</strong></p>
+      <div class="offer-proof__messages">${proofMessages}</div>
+    </section>`;
 
     for (const el of document.querySelectorAll(`[data-checkout]`)) {
       el.addEventListener(`click`, () => {
@@ -1331,8 +1343,8 @@ export function mountFunnel(shell: HTMLElement, bar: HTMLElement): () => void {
     const t = p[stepIdx];
     if (!t) return;
     const list: string[] = [];
-    if (t.type === `offer`) list.push(t.oferta.image);
-    else if (t.image) list.push(t.image);
+    if (t.type === `offer`) {
+    } else if (t.image) list.push(t.image);
     if (t.carousel) list.push(...t.carousel);
     if (t.images || t.imagesBy)
       list.push(...(Object.values(R(t.imagesBy, t.images || {})) as string[]));
